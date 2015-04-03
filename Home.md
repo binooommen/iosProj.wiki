@@ -1,0 +1,1 @@
+http://binoios-sampleerp.rhcloud.com/
